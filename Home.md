@@ -4,3 +4,6 @@ Blogs
 
 Ricardo Sánchez 
 https://rich4dev.wordpress.com/
+
+Dante Mejia
+http://restysoap.blogspot.pe/
