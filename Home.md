@@ -9,6 +9,6 @@ Dante Mejia
 http://restysoap.blogspot.pe/
 
 Eduardo Jara
-http://ejaradsd.blogspot.pe/
+http://ejarar.blogspot.pe/
 
 Jose Juarez
