@@ -7,3 +7,8 @@ https://rich4dev.wordpress.com/
 
 Dante Mejia
 http://restysoap.blogspot.pe/
+
+Eduardo Jara
+http://ejaradsd.blogspot.pe/
+
+Jose Juarez
