@@ -12,3 +12,4 @@ Eduardo Jara
 http://ejarar.blogspot.pe/
 
 Jose Juarez
+https://jjuarezdsd.wordpress.com/
